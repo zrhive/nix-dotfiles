@@ -20,14 +20,9 @@
     graphics.extraPackages = [ pkgs.vpl-gpu-rt ];
   };
 
-  programs = {
-    steam.enable = true;
-  };
-
   services = {
     ollama = {
       enable = true;
-      listenAddress = "127.0.0.1:11434";
       loadModels = [ "qwen3.5:4b" ];
     };
 
