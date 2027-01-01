@@ -39,7 +39,7 @@
     #: DEVELOPMENT ----------------------------------------------
     neovim-nightly = {
       url = "github:nix-community/neovim-nightly-overlay";
-      inputs.nixpkgs.follows = "nixpkgs";
+      # inputs.nixpkgs.follows = "nixpkgs";
     };
     direnv-instant = {
       url = "github:Mic92/direnv-instant";
