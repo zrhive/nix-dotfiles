@@ -11,8 +11,9 @@
 
   modules.gaming.games = {
     proton.enable = lib.mkDefault true;
-    heroic.enable = lib.mkDefault true;
-    faugus.enable = lib.mkDefault true;
+    lutris.enable = lib.mkDefault true;
+    # heroic.enable = lib.mkDefault true;
+    # faugus.enable = lib.mkDefault true;
     roblox.enable = lib.mkDefault true;
   };
 }
