@@ -6,10 +6,12 @@
     (modulesPath + "/installer/cd-dvd/installation-cd-minimal.nix")
   ];
 
-  environment.systemPackages = [ pkgs.neovim ];
+  environment.systemPackages = [
+    pkgs.neovim
+  ];
 
-  # isoImage = {
-  #   makeEfiBootable = true;
-  #   makeUsbBootable = true;
-  # };
+  nix.settings.experimental-features = [
+    "nix-command"
+    "flakes"
+  ];
 }
