@@ -1,12 +1,9 @@
-{ pkgs, inputs, ... }:
-let
-  inherit (pkgs.stdenv.hostPlatform) system;
-in
+{ pkgs, ... }:
 {
   home.sessionVariables.VISUAL = "nvim";
 
   programs.neovim = {
-    package = inputs.neovim-nightly.packages.${system}.default;
+    # package = inputs.neovim-nightly.packages.${system}.default;
     defaultEditor = true;
     viAlias = true;
     # withNodeJs = true;
@@ -25,6 +22,26 @@ in
         ;
     };
 
-    plugins = [ pkgs.vimPlugins.nvim-treesitter.withAllGrammars ];
+    plugins = [
+      (pkgs.vimPlugins.nvim-treesitter.withPlugins (
+        p:
+        builtins.attrValues {
+          inherit (p)
+            nix
+            lua
+            asm
+            bash
+            c
+            cpp
+            ini
+            kitty
+            kdl
+            markdown_inline
+            nasm
+            nu
+            ;
+        }
+      ))
+    ];
   };
 }

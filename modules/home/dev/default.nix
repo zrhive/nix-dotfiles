@@ -9,4 +9,5 @@
   ];
 
   modules.dev.enable = true;
+  programs.neovim.enable = true;
 }
