@@ -9,9 +9,12 @@
     age.keyFile = "/var/lib/sops/keys.txt";
 
     secrets = {
-      "networks/wifi_1/ssid" = { };
-      "networks/wifi_1/psk" = { };
-      "duckdns/token" = { };
+      "networks/home/wifi/0/ssid" = { };
+      "networks/home/wifi/0/psk" = { };
+      "desec/0/domain" = { };
+      "desec/0/email" = { };
+      "desec/0/token" = { };
+      "duckdns/0/token" = { };
     };
   };
 }

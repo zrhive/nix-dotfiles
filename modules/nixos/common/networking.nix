@@ -16,12 +16,12 @@
             };
             wifi = {
               mode = "infrastructure";
-              ssid = config.sops.secrets."networks/wifi_1/ssid".path;
+              ssid = config.sops.secrets."networks/home/wifi/0/ssid".path;
             };
             wifi-security = {
               auth-alg = "open";
               key-mgmt = "wpa-psk";
-              psk = config.sops.secrets."networks/wifi_1/psk".path;
+              psk = config.sops.secrets."networks/home/wifi/0/psk".path;
             };
             ipv4 = {
               method = "auto";
